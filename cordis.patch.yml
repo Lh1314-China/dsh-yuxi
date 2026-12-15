@@ -1,0 +1,5 @@
+# dsh-yuxi 的 loader patch：往 profile 里插一行插件。
+# 回滚：从 profile 的 package.json 里移掉这个 bundle，再删掉这一行。
+- insert:
+    - id: yuxi
+      name: dsh-yuxi
